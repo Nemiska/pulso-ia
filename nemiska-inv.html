@@ -1,0 +1,151 @@
+<!doctype html>
+<HTML lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nemiska INV</title>
+<style>
+:root{color-scheme:light;--ink:#172a29;--muted:#65716c;--lime:#c7e88c;--paper:#f3f4ee;--line:#dce3d9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);Font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:#1c3734;color:white;padding:30px max(24px,5vw)}
+h1{font-size:38px;letter-spacing:-.04em;margin:8px 0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav a{color:#173a31;background:#c7e88c;border-radius:30px;padding:9px 16px;text-decoration:none;font-weight:700}
+main{max-width:1300px;margin:auto;padding:28px 24px}
+section{display:block}section:target,body:not(:has(section:target)) #ia{display:block}
+#ia>iframe,#hogar>iframe{width:100%;height:75vh;min-height:600px;border:1px solid #dce3d9;border-radius:16px;background:white}
+.notice{background:#e9f0dd;padding:12px;border-radius:10px}.chart{height:440px;background:white}
+header{position:sticky;top:0;z-index:2}section{scroll-margin-top:220px}
+:root{--ink:#15304f;--muted:#60758d;--lime:#a9cff4;--paper:#f2f7fd;--line:#d4e2f3}header{background:#15395d}nav a{color:#102f50;background:#a9cff4}.notice{background:#e4effb}#advanced-chart{display:block;height:500px}
+@media(max-width:600px){header{padding:12px 16px}h1{font-size:25px}nav{margin-top:8px;gap:6px}nav a{padding:7px 10px;font-size:14px}main{padding:20px 16px}section{scroll-margin-top:150px}}
+.tradingview-widget-container iframe{width:100%!important}
+</style></head><body>
+<header><small>Nemiska INV</small><h1>Inversiones</h1><p>Compará opciones, plazos y costos.</p><nav><a href="https://nemiska.github.io/pulso-ia/">Pulso IA</a><a href="panel.html">Panel</a></nav></header><main>
+
+<section id="mercados"><h2>Inversiones</h2><p class="notice">Compará la evolución  de distintos mercados. Los precios y gráficos son informativos, no recomendaciones.</p>
+<!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container" style="height:440px; width:100%">
+<div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div>
+      <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-AAPL/?utm_source=www.tradingview.com&amp;utm_medium=widget_new&amp;utm_campaign=symbol-overview" rel="noopener nofollow" target="_blank"><span class="blue-text">Apple stock price</span></a><span class="trademark">&nbsp;by TradingView</span></div>
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+      {
+      "symbols": [
+        [
+          "Apple",
+          "AAPL|1D"
+        ]
+      ],
+      "chartOnly": true,
+      "width": "100%",
+"height": 408,
+      "locale": "en",
+      "colorTheme": "light",
+"autosize": true,
+      "showVolume": false,
+      "showMA": false,
+      "hideDateRanges": false,
+      "hideMarketStatus": true,
+      "hideSymbolLogo": true,
+      "scalePosition": "right",
+      "scaleMode": "Percentage",
+      "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif",
+      "fontSize": "10",
+      "noTimeScale": false,
+      "valuesTracking": "1",
+      "changeMode": "price-only",
+      "chartType": "line",
+      "maLineColor": "#2962FF",
+      "maLineWidth": 1,
+      "maLength": 9,
+      "lineWidth": 2,
+      "lineType": 0,
+      "compareSymbol": {
+        "symbol": "NASDAQ:NVDA",
+        "lineColor": "rgba(41, 98, 255, 1)",
+        "lineWidth": 2
+      },
+      "dateRanges": [
+        "1w|15",
+        "1m|60",
+        "3m|60",
+        "12m|1D"
+      ],
+      "bottomColor": "rgba(255, 255, 255, 0)",
+      "dateFormat": "MMM dd, yyyy",
+      "timeHoursFormat": "12-hours"
+    }
+    </script>
+  </div>
+<!-- TradingView Widget END -->
+<p>Ejemplo: comparación de Apple y NVIDIA. Elegí el período. <a href="https://www.tradingview.com/chart/">Abrir gráfico  para otros símbolos</a>.</p>
+<details style="background:#e4effb;border-radius:14px;padding:16px;margin:20px 0"><summary>Buscar y comparar otros activos</summary><p>Elegí el símbolo y el período. Los precios no incluyen costos ni dividendos.</p>
+<section id="advanced-chart" style="height:500px; width:100%; margin-bottom:100px">
+        <!-- TradingView Widget BEGIN -->
+        <div
+          class="tradingview-widget-container"
+          style="height: 100%; width: 100%"
+        >
+          <div
+            class="tradingview-widget-container__widget"
+            style="height: calc(100% - 32px); width: 100%"
+          ></div>
+          <script
+            type="text/javascript"
+            src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js"
+            async
+          >
+              {
+              "autosize": true,
+              "symbol": "NASDAQ:AAPL",
+              "interval": "D",
+              "timezone": "Etc/UTC",
+              "theme": "light",
+              "style": "1",
+"locale": "es",
+              "allow_symbol_change": true,
+              "calendar": false,
+              "support_host": "https://www.tradingview.com"
+            }
+          </script>
+        </div>
+        <!-- TradingView Widget END -->
+      </section>
+</details>
+<h2>Una forma clara de comparar</h2>
+<p>Son caminos para investigar, no una recomendación personalizada. El plazo, el riesgo y la necesidad de disponer del dinero cambian la elección.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0">
+<article style="background:#f5f7f1;border-radius:14px;padding:18px"><h3>Corto plazo</h3><p>Si necesitás el dinero pronto, compará liquidez y volatilidad. Para investigar: ahorro o depósitos a plazo. Revisá vencimiento, acceso y garantías aplicables.</p></article>
+<article style="background:#f5f7f1;border-radius:14px;padding:18px"><h3>Largo plazo</h3><p>Un horizonte largo permite afrontar más fluctuaciones, pero no garantiza ganancias. Investigá fondos diversificados y compará costos, moneda y exposición.</p></article>
+<article style="background:#f5f7f1;border-radius:14px;padding:18px"><h3>Trading</h3><p>La operativa activa exige tiempo y control del riesgo. Compará comisiones, tamaño de posición y pérdida posible; el apalancamiento amplifica pérdidas.</p></article>
+</div>
+<details style="background:#edf1e6;padding:18px;border-radius:14px"><summary>Más detalle para comparar</summary><p>Revisá plazo, liquidez, volatilidad, moneda, comisiones e impuestos. El gráfico compara precios: no incluye costos ni dividendos, y el pasado no predice el futuro.</p>
+<p>Fuente sobre plazo, riesgo y diversificación: <a href="https://www.investor.gov/introduction-investing/getting-started/asset-allocation" target="_blank" rel="noopener">Investor.gov</a></p></details>
+<h2>Aplicaciones para comparar</h2><p>Opciones para investigar, no una recomendación. Datos consultados el 26 de diciembre de 2026; confirmá tarifas, disponibilidad y condiciones antes de abrir una cuenta.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0">
+<article style="background:#f5f7f1;border-radius:14px;padding:18px"><h3>Gletir Global · autogestión</h3>Su cartilla vigente desde enero de 2026 muestra para acciones y ETF de EE. UU. un mínimo de USD 10 por operación; la tasa variable depende del precio. Incluye IVA.</p><a href="https://www.gletir.com/Documentos/Cartilla-de-Costos.pdf" target="_blank" rel="noopener">Ver cartilla oficial ↗</a></article>
+<article style="background:#f5f7f1;border-radius:14px;padding:18px"><h3>Paullier Online</h3><p>Su FAQ indica USD 24,95 por compra o venta en los primeros 10 trades del trimestre y USD 14,95 en los restantes. Indica un mínimo de un trade trimestral y recargo por más de 1.000 acciones.</p><a href="https://www.paullieronline.com/faq" target="_blank" rel="noopener">Ver FAQ oficial ↗</a></article>
+</div><p>Compará también custodia, retiros, cambio de moneda, impuestos, instrumentos y regulación. Los requisitos y costos pueden cambiar; no se incluyen todos aquí.</p>
+<p>Consultá precios, comisiones y condiciones antes de decidir.</p>
+<h2>Dos pruebas históricas · sin dinero real</h2>
+<p>12 meses hasta el 30 de noviembre de 2026. USD 1.000 teóricos en cada alternativa; retorno total al valor liquidativo (NAV), con distribuciones reinvertidas.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0">
+<article style="background:#f5f7f8;border-radius:14px;padding:18px"><h3>1 · BIL: letras del Tesoro de EE. UU.</h3><p><strong>+3,68% → USD 1.036,80</strong></p><p>ETF de letras a 1–3 meses. Menor exposición a cambios de tasas que bonos de mayor duración, pero no es efectivo garantizado: precio, tasa y moneda pueden variar.</p><p><a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-bloomberg-1-3-month-t-bill-etf-bil" target="_blank" rel="noopener">Fuente: State Street</a></p></article>
+<article style="background:#f5f7f8;border-radius:14px;padding:18px"><h3>2 · VTI: acciones de EE. UU.</h3><p><strong>+8,67% → USD 1.086,70</strong></p><p>ETF diversificado de acciones, con mayor volatilidad. En 2022 su retorno NAV fue −19,50%.</p><p><a href="https://advisors.vanguard.com/investments/products/vti/vanguard-morningstar-total-stock-market-etf#performance" target="_blank" rel="noopener">Fuente: Vanguard</a></p></article>
+</div>
+<p>Valores teóricos a NAV con reinversión, después de gastos del fondo, sin comisiones, impuestos ni spread. No son operaciones ni predicen el futuro; los costos pueden cambiar el resultado.</p>
+<h2>Próximas pruebas · sin dinero real</h2>
+<p>Plan del 26 de diciembre de 2026. Inicio: registrar el cierre de la próxima sesión bursátil de EE. UU. No es una orden ni una señal de compra.</p>
+<p><strong>1 · BIL:</strong> USD 1.000 teóricos en letras del Tesoro a corto plazo. <strong>2 · VTI:</strong> USD 1.000 teóricos en acciones estadounidenses diversificadas. Son pruebas separadas, no montos personales.</p>
+<p>Revisar a 3 y 12 meses: comparar retorno total con distribuciones reinvertidas y registrar la mayor caída. BIL puede bajar; VTI puede fluctuar mucho más.</p>
+<p>Ambos son ETF. Costos ilustrativos: USD 10 al entrar y USD 10 al salir. Con fracciones teóricas: valor neto = 990 × (1 + retorno total en decimal) − 10. No incluye impuestos, spread ni otros cargos; las tarifas reales pueden variar.</p>
+<p><strong>Estado:</strong> falta registrar el cierre inicial. El seguimiento es manual; todavía no hay resultados ni actualización automática de estas pruebas.</p>
+</section></main>
+<script>
+function ajustarGraficos() {
+  [300, 1200].forEach(ms => setTimeout(() => window.dispatchEvent(new Event("resize")), ms));
+}
+window.addEventListener("load", ajustarGraficos);
+window.addEventListener("hashchange", ajustarGraficos);
+document.querySelectorAll("details").forEach(el => el.addEventListener("toggle", ajustarGraficos));
+</script>
+</body></html>
